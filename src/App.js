@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { buscarTodos, criar, remover } from "./services/agendamentos";
+import { buscarTodos, criar, remover } from "./service/agendamentos";
 
 function App() {
   const [agendamentos, setAgendamentos] = useState([]);
